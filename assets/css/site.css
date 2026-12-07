@@ -2750,6 +2750,16 @@ main {
     color: #a11d1d;
 }
 
+.contact-form-a1810:has(input[name="form_type"][value="partner"]) .contact-form-msg.success {
+    background: rgba(40, 180, 100, 0.22);
+    color: #9FF5C0;
+}
+
+.contact-form-a1810:has(input[name="form_type"][value="partner"]) .contact-form-msg.error {
+    background: rgba(220, 60, 60, 0.22);
+    color: #FFC2C2;
+}
+
 .contact-side {
     padding-top: 12px;
 }
